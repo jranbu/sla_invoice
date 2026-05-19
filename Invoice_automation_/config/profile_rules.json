@@ -1,0 +1,16 @@
+{
+  "profiles": [
+    {
+      "name": "DP",
+      "keywords": ["dp", "delivery point"]
+    },
+    {
+      "name": "Block Load",
+      "keywords": ["block load", "blockload"]
+    },
+    {
+      "name": "Billing",
+      "keywords": ["billing", "invoice"]
+    }
+  ]
+}
